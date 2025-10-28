@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "Times New Roman";
+        color: #f9ebea;
+        background-color: #3498db;
+        height: 100vh;
+      }
+      .headphones {
+        width: 350px;
+        height: 400px;
+        border-radius: 10%;
+      }
+      /* Price + button row */
+      .last {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 20px;
+        font-size: 28px;
+      }
+
+      /* Price styling */
+      .number {
+        color: darkblue;
+        font-weight: bold;
+        margin-left: 10px;
+      }
+
+      /* Button styling */
+      .button {
+        background-color: crimson;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .button:hover {
+        background-color: darkred;
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="everything">
+      <h1 class="head">
+        This is Beats by
+        <em
+          ><strong><u>Dr. dre</u></strong></em
+        >
+      </h1>
+      <section class="main">
+        <div class="phones">
+          <img
+            class="headphones"
+            src="images/sam-grozyan-yDC3NXxrtyc-unsplash.jpg"
+            alt="a picture of headphones"
+          />
+        </div>
+        <div class="text">
+          <p>
+            "Experience sound like never before. Our headphones combine premium
+            audio quality, comfort, and style—designed to keep you connected to
+            your music anytime, anywhere."
+          </p>
+        </div>
+      </section>
+
+      <section class="last">
+        <p class="money">Get yours at <span class="number">$299</span></p>
+        <button class="button">BUY NOW!</button>
+      </section>
+    </div>
+  </body>
+</html>
